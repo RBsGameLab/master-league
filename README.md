@@ -10,7 +10,8 @@ in eFootball.
 Get the latest `Master League x.y.exe` from **[Releases](https://github.com/RBsGameLab/master-league/releases/latest)**.
 It is a single file: put it in a folder of its own (your saves are stored next to it).
 
-From 1.6 on, the program tells you when a new version is out and can update itself.
+From 1.7.4 on, the program no longer checks for new versions by itself. To update, download the new exe
+here, or open **About → Check for updates** in the program (you can turn checking at startup back on there).
 This repository only hosts the released program and its update feed (`latest.json`, signed).
 
 ## Upgrading
